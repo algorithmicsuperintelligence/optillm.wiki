@@ -6,6 +6,6 @@ Welcome to the optillm wiki! You will find more details, running examples and ot
 
 ### Integrations with existing tools
 
-* [[patchwork|patchwork]]
+* [[Patchwork|patchwork]]
 
 
