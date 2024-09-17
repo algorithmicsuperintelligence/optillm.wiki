@@ -1,5 +1,3 @@
-# Patchwork 
-
 Patchwork is an open-source framework to automated development gruntwork like PR reviews, bug fixing, security patching, and more using a self-hosted CLI agent and your preferred LLMs.
 
 Once we install patchwork with
