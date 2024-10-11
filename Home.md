@@ -1,4 +1,4 @@
-Welcome to the optillm wiki! You will find more details, running examples and other documentation here.
+Welcome to the optillm wiki! You will find more details here, including running examples, code samples and other documentation.
 
 ### Detailed running examples
 
