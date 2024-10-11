@@ -1,6 +1,6 @@
 Welcome to the optillm wiki! You will find more details here, including running examples, code samples and other documentation.
 
-### Code Samples
+### Code samples
 * [[Build your own plugin|Build your own plugin]]
 
 ### Detailed running examples
