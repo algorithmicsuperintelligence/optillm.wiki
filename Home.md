@@ -2,7 +2,7 @@ Welcome to the optillm wiki! You will find more details here, including running 
 
 ### Code samples
 * [[Build your own plugin|Build your own plugin]]
-# [[Using the privacy plugin|privacy plugin]]
+* [[Using the privacy plugin|privacy plugin]]
 
 ### Detailed running examples
 * [[MCTS|MCTS]]
